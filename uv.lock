@@ -1227,7 +1227,7 @@ dev = [
     { name = "datamodel-code-generator" },
     { name = "diff-cover" },
     { name = "pytest-cov" },
-    { name = "pytest-homeassistant" },
+    { name = "pytest-homeassistant", specifier = ">=2026.11.0" },
     { name = "python-dotenv" },
     { name = "ruff" },
     { name = "ty" },
